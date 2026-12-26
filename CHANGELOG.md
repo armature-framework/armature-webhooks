@@ -9,6 +9,10 @@ Earlier changes are recorded in the workspace [`CHANGELOG.md`](../CHANGELOG.md).
 
 ## [Unreleased]
 
+### Changed
+
+- Requires `getrandom` 0.4 (was `0.3`).
+
 ## [0.8.0] - 2026-12-04
 
 ### Changed
